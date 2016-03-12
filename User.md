@@ -1,12 +1,14 @@
-
-
 ### Endpoints:
 ***
 GET: **/api/user/{id}** - Gets user with provided Id - In progress
+
+***
 
 POST: **/api/account/changePassword** - In progress
 Fields:
 * OldPassword
 * Password
+
 ***
+
 POST: **api/manage/changeAvatar** - In progress

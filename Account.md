@@ -10,4 +10,4 @@ You should send headers:
 - password : <your password>
 
 ***
-POST: **/account/changeAvatar** - In progress
+POST: **api/account/changeAvatar** - In progress

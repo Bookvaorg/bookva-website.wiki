@@ -1,0 +1,13 @@
+# Account API
+In our app we use [token-based authentication](http://bitoftech.net/2014/06/01/token-based-authentication-asp-net-web-api-2-owin-asp-net-identity/).
+
+### Endpoints:
+***
+GET: **/Token** - get token to access
+You should send headers:
+- grant_type : "password"
+- username : <your username>
+- password : <your password>
+
+***
+POST: **/account/changeAvatar** - In progress

@@ -3,11 +3,23 @@ In our app we use [token-based authentication](http://bitoftech.net/2014/06/01/t
 
 ### Endpoints:
 ***
-GET: **/Token** - get token to access
+GET: **/Token** - get token to access endpoints, that need authorization
 You should send headers:
-- grant_type : "password"
-- username : <your username>
-- password : <your password>
+* grant_type : "password"
+* username : <your username>
+* password : <your password>
 
+***
+POST: **/api/account/register**
+Fields:
+* Email
+* Login
+* Password
+
+***
+POST: **/api/account/resetpassword**
+Fields:
+* Email
+* Password
 ***
 POST: **api/account/changeAvatar** - In progress

@@ -2,8 +2,8 @@
 
 Click this links to view information about endpoints.
 
-* [Authorization](https://github.com/)
+* [[Account|account]] 
 
-* [Literature works](https://github.com/)
+* [[Literature works|literature-works]]
 
-* [Authors](https://github.com/)
+* [[Authors|authors]]

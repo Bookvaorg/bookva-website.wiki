@@ -31,4 +31,4 @@ Fields:
 * Pseudonym
 * UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book.
 * DateOfBirth 
-* Works (collection of [work previews|] of this author)
+* Works (collection of [work previews|literature works] of this author)

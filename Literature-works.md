@@ -1,6 +1,6 @@
 ### Endpoints:
 ***
-GET: **/api/author/** - get authors list
+GET: **/api/author/** - get works preview list
 If you send data below url-encoded, you will get paginated list.
 * Page
 * PageSize

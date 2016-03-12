@@ -5,8 +5,8 @@ In our app we use [token-based authentication](http://bitoftech.net/2014/06/01/t
 GET: **/Token** - get token to access endpoints, that need authorization
 You should send headers:
 * grant_type : "password"
-* username : <your username>
-* password : <your password>
+* username : "your username"
+* password : "your password"
 
 ***
 POST: **/api/account/register**

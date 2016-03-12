@@ -2,7 +2,7 @@ Click this links to view information about endpoints.
 
 * [[Account|account]] 
 
-* [[Manage account|manage-account]]
+* [[User|user]]
 
 * [[Literature works|literature-works]]
 

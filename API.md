@@ -1,5 +1,3 @@
-# API wiki
-
 Click this links to view information about endpoints.
 
 * [[Account|account]] 

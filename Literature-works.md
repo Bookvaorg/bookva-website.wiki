@@ -1,34 +1,65 @@
 ### Endpoints:
 ***
-GET: **/api/author/** - get works preview list
-If you send data below url-encoded, you will get paginated list.
-* Page
-* PageSize
+GET: **/api/works/** - get works preview list paginated.
+If you send data below url-encoded, you can customize pagination.
+* Page - default 1
+* PageSize - default 10
+
+Sample response :
+
+`[  
+  {
+   "id": 2,
+    "title": "11/22/63",
+    "description": "Этот роман безоговорочно признают лучшей книгой Стивена Кинга и миллионы фанатов писателя, и серьёзные литературные критики. …Убийство президента Кеннеди стало самым трагическим событием американской истории ХХ века. Тайна его до сих пор не раскрыта. Но что, если случится чудо? Если появится возможность отправиться в прошлое и предотвратить катастрофу? Это предстоит выяснить обычному учителю из маленького городка Джейку Эппингу, получившему доступ к временному порталу. Его цель — спасти Кеннеди. Но какова будет цена спасения?",
+    "workType": 2,
+    "isAnonymous": false,
+    "coverSource": null,
+    "authors": [
+      {
+        "id": 5,
+        "displayName": "Стивен  Кинг",
+        "pictureSource": null
+      }
+    ]
+  }
+]`
 
 ***
 
-GET: **/api/author/{id}** - Get author by id.
+GET: **/api/author/{id}** - Get work by id.
 
 You will get following information:
 * Id
-* Name
-* Surname
-* PictureSource (url to get picture)
-* Pseudonym
-* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book.
-* DateOfBirth 
-* Works (collection of [work previews|] of this author)
+* Title
+* Description
+* Extract1
+* Extract2
+* Extract3
+* DateAdded
+* DateCreated
+* WorkType
+* Text
+* IsAnonymous - shows wheter to show author or not
+* CoverSource
+* Authors (collection of [author previews|author] of this work)
 
 ***
 
-POST: **/api/author/** - create new author
+POST: **/api/works/** - create new work
 
 Fields:
 * Id
-* Name
-* Surname
-* PictureSource (url to get picture)
-* Pseudonym
-* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book.
-* DateOfBirth 
-* Works (collection of [work previews|] of this author)
+* Title
+* Description
+* Extract1
+* Extract2
+* Extract3
+* DateCreated
+* WorkType
+* Text
+* IsAnonymous - shows wheter to show author or not
+* CoverSource
+* AuthorsIds (collection of authorIds (of int type))
+* Genres - In progress
+* Keywords - In Progress

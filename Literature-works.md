@@ -42,7 +42,7 @@ You will get following information:
 * Text
 * IsAnonymous - shows wheter to show author or not
 * CoverSource
-* Authors (collection of author previews(see [[Author API|author]]) of this work)
+* Authors (collection of author previews(see [[Authors API|authors]]) of this work)
 
 ***
 

@@ -28,7 +28,28 @@ Fields:
 * Name
 * Surname
 * PictureSource (url to get picture)
+* PreviewPictureSource (url to get preview picture)
 * Pseudonym
 * UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book.
 * DateOfBirth 
 * Works (collection of work previews (see [[Literature Works API|literature-works]]) of this author)
+
+***
+
+PUT: **/api/author/** - edit author
+
+Fields:
+* Id
+* Name
+* Surname
+* PictureSource (url to get picture)
+* PreviewPictureSource (url to get preview picture)
+* Pseudonym
+* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book.
+* DateOfBirth 
+* Works (collection of work previews (see [[Literature Works API|literature-works]]) of this author)
+
+***
+POST: **/api/author/changePicture/{id}** - change picture in author with id
+Fields:
+* image - attached image

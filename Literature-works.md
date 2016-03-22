@@ -85,3 +85,9 @@ Fields:
 * AuthorsIds (collection of authorIds (of int type))
 * Genres - In progress
 * Keywords - In Progress
+
+***
+POST: **/api/works/changePicture** - change cover in work with id
+
+Fields:
+* image - attached image

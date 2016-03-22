@@ -60,11 +60,14 @@ Fields:
 * Text
 * IsAnonymous - shows wheter to show author or not
 * CoverSource
+* PreviewCoverSource
 * AuthorsIds (collection of authorIds (of int type))
 * Genres - In progress
 * Keywords - In Progress
 
-POST: **/api/works/** - create new work
+***
+
+PUT: **/api/works/** - edit work
 
 Fields:
 * Id
@@ -78,6 +81,7 @@ Fields:
 * Text
 * IsAnonymous - shows wheter to show author or not
 * CoverSource
+* PreviewCoverSource
 * AuthorsIds (collection of authorIds (of int type))
 * Genres - In progress
 * Keywords - In Progress

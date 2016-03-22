@@ -20,3 +20,8 @@ POST: **/api/account/resetpassword**
 Fields:
 * Email
 * Password
+
+***
+POST: **/api/account/changePicture**
+Fields:
+* image - attached image

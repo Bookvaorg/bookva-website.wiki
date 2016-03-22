@@ -27,7 +27,7 @@ Sample response :
 
 ***
 
-GET: **/api/author/{id}** - Get work by id.
+GET: **/api/works/{id}** - Get work by id.
 
 You will get following information:
 * Id
@@ -45,6 +45,24 @@ You will get following information:
 * Authors (collection of author previews(see [[Authors API|authors]]) of this work)
 
 ***
+
+POST: **/api/works/** - create new work
+
+Fields:
+* Id
+* Title
+* Description
+* Extract1
+* Extract2
+* Extract3
+* DateCreated
+* WorkType
+* Text
+* IsAnonymous - shows wheter to show author or not
+* CoverSource
+* AuthorsIds (collection of authorIds (of int type))
+* Genres - In progress
+* Keywords - In Progress
 
 POST: **/api/works/** - create new work
 

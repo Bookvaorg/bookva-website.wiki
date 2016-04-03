@@ -43,7 +43,7 @@ You will get following information:
 * IsAnonymous - shows wheter to show author or not
 * CoverSource
 * Authors (collection of author previews(see [[Authors API|authors]]) of this work)
-* Reviews (collection of reviews related to this work)
+* Reviews (collection of reviews related to this work) [[More info|reviews]]
 
 ***
 

@@ -9,7 +9,8 @@ You should send headers:
 * password : "your password"
 
 ***
-POST: **/api/account/register**
+POST: **/api/account/register** 
+_NOTE: Password must contain at least one digit, one lowercase letter and the total length must be more than 6 symbols._
 Fields:
 * Email
 * Login

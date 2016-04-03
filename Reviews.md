@@ -1,5 +1,6 @@
 Reviews are sent with works, while consuming them by id.
-You will get following data:
+
+You will get the following data:
 * Id
 * Title
 * Text

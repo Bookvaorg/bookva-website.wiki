@@ -3,14 +3,17 @@ In our app we use [token-based authentication](http://bitoftech.net/2014/06/01/t
 ### Endpoints:
 ***
 GET: **/Token** - get token to access endpoints, that need authorization
-You should send headers:
+
+You should send following headers:
 * grant_type : "password"
 * username : "your username"
 * password : "your password"
 
 ***
 POST: **/api/account/register** 
+
 _NOTE: Password must contain at least one digit, one lowercase letter and the total length must be more than 6 symbols._
+
 Fields:
 * Email
 * Login

@@ -1,3 +1,9 @@
+Preview user model:
+Fields:
+* Id 
+* Nickname
+* PreviewPictureSource 
+
 ### Endpoints:
 ***
 GET: **/api/user/{id}** - Gets user with provided Id - In progress

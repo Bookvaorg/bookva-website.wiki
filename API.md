@@ -7,3 +7,5 @@ Click this links to view information about endpoints.
 * [[Literature works|literature-works]]
 
 * [[Authors|authors]]
+
+* [[Reviews|reviews]]

@@ -12,7 +12,6 @@ You will get the following data:
 POST: **/api/reviews/** - add a review
 
 Fields:
-* Id
 * Title
 * Text
 * UserId 

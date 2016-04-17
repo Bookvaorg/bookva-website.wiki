@@ -1,13 +1,13 @@
 ### Endpoints:
 ***
-GET: **/api/author/** - get authors list
+GET: **/api/authors/** - get authors list
 If you send data below url-encoded, you will get paginated list.
 * Page
 * PageSize
 
 ***
 
-GET: **/api/author/{id}** - Get author by id.
+GET: **/api/authors/{id}** - Get author by id.
 
 You will get following information:
 * Id
@@ -21,7 +21,7 @@ You will get following information:
 
 ***
 
-POST: **/api/author/** - create new author
+POST: **/api/authors/** - create new author
 
 Fields:
 * Id
@@ -50,6 +50,6 @@ Fields:
 * Works (collection of work previews (see [[Literature Works API|literature-works]]) of this author)
 
 ***
-POST: **/api/author/changePicture/{id}** - change picture in author with id
+POST: **/api/authors/changePicture/{id}** - change picture in author with id
 Fields:
 * image - attached image

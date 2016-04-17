@@ -44,6 +44,8 @@ You will get following information:
 * CoverSource
 * Authors (collection of author previews(see [[Authors API|authors]]) of this work)
 * Reviews (collection of reviews related to this work) [[More info|reviews]]
+* Genres
+* Keywords
 
 ***
 
@@ -63,8 +65,8 @@ Fields:
 * CoverSource
 * PreviewCoverSource
 * AuthorsIds (collection of authorIds (of int type))
-* Genres - In progress
-* Keywords - In Progress
+* Genres - { id, value} - in case of new value leave id empty or set null
+* Keywords - { id, value} - in case of new value leave id empty or set null
 
 ***
 
@@ -84,8 +86,8 @@ Fields:
 * CoverSource
 * PreviewCoverSource
 * AuthorsIds (collection of authorIds (of int type))
-* Genres - In progress
-* Keywords - In Progress
+* Genres - { id, value} - in case of new value leave id empty or set null
+* Keywords - { id, value} - in case of new value leave id empty or set null
 
 ***
 POST: **/api/works/changePicture** - change cover in work with id

@@ -9,3 +9,7 @@ Click this links to view information about endpoints.
 * [[Authors|authors]]
 
 * [[Reviews|reviews]]
+
+* [[Keywords|keywords]]
+
+* [[Genres|genres]]

@@ -37,7 +37,7 @@ You will get following information:
 * Extract2
 * Extract3
 * DateAdded
-* DateCreated
+* YearCreated - short, optional
 * WorkType
 * Text
 * IsAnonymous - shows wheter to show author or not
@@ -58,7 +58,7 @@ Fields:
 * Extract1
 * Extract2
 * Extract3
-* DateCreated
+* YearCreated - short, optional
 * WorkType
 * Text
 * IsAnonymous - shows wheter to show author or not
@@ -79,7 +79,7 @@ Fields:
 * Extract1
 * Extract2
 * Extract3
-* DateCreated
+* YearCreated - short, optional
 * WorkType
 * Text
 * IsAnonymous - shows wheter to show author or not

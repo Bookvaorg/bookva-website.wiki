@@ -100,14 +100,15 @@ Fields:
 ***
 POST: **/api/works/{id}/rate/{mark}** - rate work
 
-User MUST be authorized to rate.
+User MUST be authorized to rate and own this work.
 Parameters:
 * id - work id
 * mark - setted mark
 
 ***
 POST: **/api/works/{id}/changeStatus/{status}** - change work status
-User MUST be authorized to rate.
+
+User MUST be authorized to rate and it must be HIS work.
 Parameters:
 * id - work id
 * status - string, one of the following "Posted", "Drafted", "Hidden"

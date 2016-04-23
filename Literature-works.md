@@ -98,9 +98,16 @@ Fields:
 * image - attached image
 
 ***
-POST: **/api/works/{id}/rate/{mark}** - change cover in work with id
+POST: **/api/works/{id}/rate/{mark}** - rate work
 
 User MUST be authorized to rate.
 Parameters:
 * id - work id
 * mark - setted mark
+
+***
+POST: **/api/works/{id}/changeStatus/{status}** - change work status
+User MUST be authorized to rate.
+Parameters:
+* id - work id
+* status - string, one of the following "Posted", "Drafted", "Hidden"

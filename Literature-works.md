@@ -12,7 +12,7 @@ Sample response :
    "id": 2,
     "title": "11/22/63",
     "description": "Этот роман безоговорочно признают лучшей книгой Стивена Кинга и миллионы фанатов писателя, и серьёзные литературные критики. …Убийство президента Кеннеди стало самым трагическим событием американской истории ХХ века. Тайна его до сих пор не раскрыта. Но что, если случится чудо? Если появится возможность отправиться в прошлое и предотвратить катастрофу? Это предстоит выяснить обычному учителю из маленького городка Джейку Эппингу, получившему доступ к временному порталу. Его цель — спасти Кеннеди. Но какова будет цена спасения?",
-    "workType": 2,
+    "status": "Posted",
     "isAnonymous": false,
     "coverSource": null,
     "authors": [
@@ -38,7 +38,7 @@ You will get following information:
 * Extract3
 * DateAdded
 * YearCreated - short, optional
-* WorkType
+* Status - string, one of the following "Posted", "Drafted", "Hidden"
 * Text
 * IsAnonymous - shows wheter to show author or not
 * CoverSource
@@ -46,6 +46,9 @@ You will get following information:
 * Reviews (collection of reviews related to this work) [[More info|reviews]]
 * Genres
 * Keywords
+* TotalVotes
+* CurrentUserVote
+* AverageRating
 
 ***
 
@@ -59,7 +62,6 @@ Fields:
 * Extract2
 * Extract3
 * YearCreated - short, optional
-* WorkType
 * Text
 * IsAnonymous - shows wheter to show author or not
 * CoverSource
@@ -80,7 +82,7 @@ Fields:
 * Extract2
 * Extract3
 * YearCreated - short, optional
-* WorkType
+* Status - string, one of the following "Posted", "Drafted", "Hidden"
 * Text
 * IsAnonymous - shows wheter to show author or not
 * CoverSource
@@ -94,3 +96,11 @@ POST: **/api/works/changePicture** - change cover in work with id
 
 Fields:
 * image - attached image
+
+***
+POST: **/api/works/{id}/rate/{mark}** - change cover in work with id
+
+User MUST be authorized to rate.
+Parameters:
+* id - work id
+* mark - setted mark

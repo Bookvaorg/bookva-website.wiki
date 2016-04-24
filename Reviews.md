@@ -12,10 +12,10 @@ You will get the following data:
 POST: **/api/reviews/** - add a review
 
 Fields:
-* Title
-* Text
-* UserId 
-* WorkId
+* Title - **REQUIRED, MAXLENGTH-250**
+* Text - **REQUIRED, MAXLENGTH-2000**
+* UserId - **REQUIRED** 
+* WorkId - **REQUIRED**
 
 ***
 
@@ -23,10 +23,10 @@ PUT: **/api/reviews/changePassword** - edit review
 
 Fields:
 * Id
-* Title
-* Text
-* UserId 
-* WorkId
+* Title - **REQUIRED, MAXLENGTH-250**
+* Text - **REQUIRED, MAXLENGTH-2000**
+* UserId - **REQUIRED** 
+* WorkId - **REQUIRED**
 
 ***
 

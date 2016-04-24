@@ -24,30 +24,27 @@ You will get following information:
 POST: **/api/authors/** - create new author
 
 Fields:
-* Id
-* Name
-* Surname
-* PictureSource (url to get picture)
-* PreviewPictureSource (url to get preview picture)
-* Pseudonym
-* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book.
-* DateOfBirth 
-* Works (collection of work previews (see [[Literature Works API|literature-works]]) of this author)
+* Name  - **REQIURED, MAXLENGTH-30**
+* Surname - **REQIURED, MAXLENGTH-30**
+* PictureSource (url to get picture) - **REQIURED, MAXLENGTH-255**
+* PreviewPictureSource (url to get preview picture) - **REQIURED, MAXLENGTH-255**
+* Pseudonym - **MAXLENGTH-35**
+* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book). - **REQIURED**
+* DateOfBirth  - **REQIURED**
 
 ***
 
 PUT: **/api/author/** - edit author
 
 Fields:
-* Id
-* Name
-* Surname
-* PictureSource (url to get picture)
-* PreviewPictureSource (url to get preview picture)
-* Pseudonym
-* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book.
-* DateOfBirth 
-* Works (collection of work previews (see [[Literature Works API|literature-works]]) of this author)
+* Id  - **REQIURED0**
+* Name - **REQIURED, MAXLENGTH-30**
+* Surname - **REQIURED, MAXLENGTH-30**
+* PictureSource (url to get picture) - **REQIURED, MAXLENGTH-255**
+* PreviewPictureSource (url to get preview picture) - **REQIURED, MAXLENGTH-255**
+* Pseudonym - **MAXLENGTH-35**
+* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book. - **REQIURED**
+* DateOfBirth  - **REQIURED**
 
 ***
 POST: **/api/authors/changePicture/{id}** - change picture in author with id

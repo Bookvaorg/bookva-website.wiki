@@ -11,4 +11,4 @@ GET: **api/keywords/** - get all existing keywords. Can be used in lookup input 
 
 POST: **/api/keywords/** - add keyword
 
-Send keyword name in body
+Send keyword name in body. **MAXLENGTH-20**

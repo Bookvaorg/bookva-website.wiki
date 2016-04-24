@@ -11,7 +11,7 @@ GET: **api/genres/** - get all existing genres. Can be used in lookup input cont
 
 POST: **/api/genres/** - add genre
 
-Send genre name in body
+Send genre name in body **MAXLENGTH-30**
 
 
 

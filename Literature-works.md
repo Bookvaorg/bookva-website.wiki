@@ -4,6 +4,8 @@ GET: **/api/works/** - get works preview list paginated.
 If you send data below url-encoded, you can customize pagination.
 * Page - default 1
 * PageSize - default 10
+* FieldName - field to sort on (default title)
+* Order - sort order, "ascending"(by default) or "descending"
 
 Sample response :
 
@@ -70,6 +72,33 @@ Fields:
 * Genres - { id, value} - in case of new value leave id empty or set null
 * Keywords - { id, value} - in case of new value leave id empty or set null
 
+***
+
+POST: **/api/works/filter** - get works preview list paginated.
+Send this fields to filter(you can specify only some of them):
+* Page - default 1
+* PageSize - default 10
+* FieldName - field to sort on (default title)
+* Order - sort order, "ascending"(by default) or "descending"
+* Title" - string that title must contain
+* YearCreated - year works are was created
+* AuthorIds - array of authors' ids
+* GenresIds - array of genres' ids
+* KeywordsIds - array of keywords' ids
+
+Sample json to send in body:
+
+`{`
+    `"page":"1",`
+    `"pageSize":"10",`
+    `"fieldName": "id",`
+    `"order" : "descending",`
+    `"title" :"зел",`
+    `"yearCreated": "",`
+    `"authorIds": [2,4],`
+    `"genresIds": [2,1],`
+    `"keywordsIds" :[2,5]`
+`}`
 ***
 
 PUT: **/api/works/** - edit work

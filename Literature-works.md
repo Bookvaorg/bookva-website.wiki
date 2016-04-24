@@ -55,17 +55,17 @@ You will get following information:
 POST: **/api/works/** - create new work
 
 Fields:
-* Id
-* Title
-* Description
-* Extract1
-* Extract2
-* Extract3
+* Id 
+* Title - **REQUIRED, MAXLENGTH-50**
+* Description - **REQUIRED, MAXLENGTH-1000**
+* Extract1 - **REQUIRED, MAXLENGTH-4000**
+* Extract2 - **MAXLENGTH-4000**
+* Extract3 - **MAXLENGTH-4000**
 * YearCreated - short, optional
-* Text
+* Text - **REQUIRED**
 * IsAnonymous - shows wheter to show author or not
-* CoverSource
-* PreviewCoverSource
+* CoverSource - **REQUIRED, MAXLENGTH-255**
+* PreviewCoverSource - **REQUIRED, MAXLENGTH-255**
 * AuthorsIds (collection of authorIds (of int type))
 * Genres - { id, value} - in case of new value leave id empty or set null
 * Keywords - { id, value} - in case of new value leave id empty or set null
@@ -76,17 +76,17 @@ PUT: **/api/works/** - edit work
 
 Fields:
 * Id
-* Title
-* Description
-* Extract1
-* Extract2
-* Extract3
+* Title - **REQUIRED, MAXLENGTH-50**
+* Description- **REQUIRED, MAXLENGTH-1000**
+* Extract1 - **REQUIRED, MAXLENGTH-4000**
+* Extract2 - **MAXLENGTH-4000**
+* Extract3 - **MAXLENGTH-4000**
 * YearCreated - short, optional
 * Status - string, one of the following "Posted", "Drafted", "Hidden"
-* Text
+* Text - **REQUIRED**
 * IsAnonymous - shows wheter to show author or not
-* CoverSource
-* PreviewCoverSource
+* CoverSource - **REQUIRED, MAXLENGTH-255**
+* PreviewCoverSource - **REQUIRED, MAXLENGTH-255**
 * AuthorsIds (collection of authorIds (of int type))
 * Genres - { id, value} - in case of new value leave id empty or set null
 * Keywords - { id, value} - in case of new value leave id empty or set null

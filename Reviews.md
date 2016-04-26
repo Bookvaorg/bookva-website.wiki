@@ -9,25 +9,23 @@ You will get the following data:
 
 ### Endpoints:
 ***
-POST: **/api/reviews/** - add a review
+POST: **/api/reviews/** - add a review - user must be logged in
 
 Fields:
 * Title - **REQUIRED, MAXLENGTH-250**
 * Text - **REQUIRED, MAXLENGTH-2000**
-* UserId - **REQUIRED** 
 * WorkId - **REQUIRED**
 
 ***
 
-PUT: **/api/reviews/changePassword** - edit review
+PUT: **/api/reviews/changePassword** - edit review - user must be logged in
 
 Fields:
 * Id
 * Title - **REQUIRED, MAXLENGTH-250**
 * Text - **REQUIRED, MAXLENGTH-2000**
-* UserId - **REQUIRED** 
 * WorkId - **REQUIRED**
 
 ***
 
-DELETE: **api/reviews/{id}** - delete review with id
+DELETE: **api/reviews/{id}** - delete review with id - user must be logged in

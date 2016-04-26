@@ -4,7 +4,7 @@ In our app we use [token-based authentication](http://bitoftech.net/2014/06/01/t
 ***
 POST: **/Token** - get token to access endpoints, that need authorization
 
-You should send following headers:
+You should send following fields urlencoded:
 * grant_type : "password"
 * username : "your username"
 * password : "your password"

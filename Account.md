@@ -2,7 +2,7 @@ In our app we use [token-based authentication](http://bitoftech.net/2014/06/01/t
 
 ### Endpoints:
 ***
-GET: **/Token** - get token to access endpoints, that need authorization
+POST: **/Token** - get token to access endpoints, that need authorization
 
 You should send following headers:
 * grant_type : "password"

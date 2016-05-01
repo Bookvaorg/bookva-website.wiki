@@ -18,3 +18,7 @@ Fields:
 ***
 
 POST: **api/manage/changeAvatar** - In progress
+
+***
+
+POST: **api/account/isAdmin ** - returns bool, that tells whether user is in Admin role

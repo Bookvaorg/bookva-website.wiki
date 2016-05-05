@@ -57,7 +57,6 @@ You will get following information:
 POST: **/api/works/** - create new work
 
 Fields:
-* Id 
 * Title - **REQUIRED, MAXLENGTH-50**
 * Description - **REQUIRED, MAXLENGTH-1000**
 * Extract1 - **REQUIRED, MAXLENGTH-4000**

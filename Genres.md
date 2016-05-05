@@ -15,4 +15,3 @@ Send genre name in body **MAXLENGTH-30**
 
 
 
-DELETE: **api/reviews/{id}** - delete review with id

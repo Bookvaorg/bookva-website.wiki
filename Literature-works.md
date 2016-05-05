@@ -58,15 +58,15 @@ POST: **/api/works/** - create new work
 
 Fields:
 * Title - **REQUIRED, MAXLENGTH-50**
-* Description - **REQUIRED, MAXLENGTH-1000**
-* Extract1 - **REQUIRED, MAXLENGTH-4000**
+* Description - **MAXLENGTH-1000**
+* Extract1 - **MAXLENGTH-4000**
 * Extract2 - **MAXLENGTH-4000**
 * Extract3 - **MAXLENGTH-4000**
 * YearCreated - short, optional
-* Text - **REQUIRED**
+* Text 
 * IsAnonymous - shows wheter to show author or not
-* CoverSource - **REQUIRED, MAXLENGTH-255**
-* PreviewCoverSource - **REQUIRED, MAXLENGTH-255**
+* CoverSource - **MAXLENGTH-255**
+* PreviewCoverSource - **MAXLENGTH-255**
 * AuthorsIds (collection of authorIds (of int type))
 * Genres - { id, value} - in case of new value leave id empty or set null
 * Keywords - { id, value} - in case of new value leave id empty or set null
@@ -105,16 +105,16 @@ PUT: **/api/works/** - edit work
 Fields:
 * Id
 * Title - **REQUIRED, MAXLENGTH-50**
-* Description- **REQUIRED, MAXLENGTH-1000**
-* Extract1 - **REQUIRED, MAXLENGTH-4000**
+* Description- **MAXLENGTH-1000**
+* Extract1 - **MAXLENGTH-4000**
 * Extract2 - **MAXLENGTH-4000**
 * Extract3 - **MAXLENGTH-4000**
 * YearCreated - short, optional
 * Status - string, one of the following "Posted", "Drafted", "Hidden"
-* Text - **REQUIRED**
+* Text
 * IsAnonymous - shows wheter to show author or not
-* CoverSource - **REQUIRED, MAXLENGTH-255**
-* PreviewCoverSource - **REQUIRED, MAXLENGTH-255**
+* CoverSource - **MAXLENGTH-255**
+* PreviewCoverSource - **MAXLENGTH-255**
 * AuthorsIds (collection of authorIds (of int type))
 * Genres - { id, value} - in case of new value leave id empty or set null
 * Keywords - { id, value} - in case of new value leave id empty or set null

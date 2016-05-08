@@ -32,6 +32,7 @@ Fields:
 * Login
 * Password
 
+***
 POST: **/api/account/createAuthor ** - create author for current user
 
 Fields:

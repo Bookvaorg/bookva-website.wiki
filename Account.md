@@ -33,7 +33,7 @@ Fields:
 * Password
 
 ***
-POST: **/api/account/createAuthor ** - create author for current user
+POST: **/api/account/createAuthor** - create author for current user
 
 Fields:
 * Name  - **REQIURED, MAXLENGTH-30**

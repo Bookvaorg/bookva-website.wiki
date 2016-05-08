@@ -32,6 +32,17 @@ Fields:
 * Login
 * Password
 
+POST: **/api/account/createAuthor ** - create author for current user
+
+Fields:
+* Name  - **REQIURED, MAXLENGTH-30**
+* Surname - **REQIURED, MAXLENGTH-30**
+* PictureSource (url to get picture) - **REQIURED, MAXLENGTH-255**
+* PreviewPictureSource (url to get preview picture) - **REQIURED, MAXLENGTH-255**
+* Pseudonym - **MAXLENGTH-35**
+* UsePseudonym (bool field, shows whether to use Name+Surname or Pseudonym while showing info about book). - **REQIURED**
+* DateOfBirth  - **REQIURED**
+
 ***
 POST: **/api/account/resetpassword**
 
